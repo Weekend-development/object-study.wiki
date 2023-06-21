@@ -1,7 +1,7 @@
 ### Ch1. 객체, 설계
 [이정수](https://github.com/Weekend-development/object-study/wiki/%EC%9D%B4%EC%A0%95%EC%88%98---%EA%B0%9D%EC%B2%B4,-%EC%84%A4%EA%B3%84)
 [이남대](https://github.com/Weekend-development/object-study/wiki/%EC%9D%B4%EB%82%A8%EB%8C%80-%EA%B0%9D%EC%B2%B4,-%EC%84%A4%EA%B3%84)
-[이중권]()
+[이중권](https://github.com/Weekend-development/object-study/wiki/이중권-객체,-설계)
 [김윤겸]()
 [장호준](https://github.com/Weekend-development/object-study/wiki/%EC%9E%A5%ED%98%B8%EC%A4%80-%EA%B0%9D%EC%B2%B4,-%EC%84%A4%EA%B3%84)
 
