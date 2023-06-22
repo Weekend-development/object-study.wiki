@@ -2,7 +2,7 @@
 [이정수](https://github.com/Weekend-development/object-study/wiki/%EC%9D%B4%EC%A0%95%EC%88%98---%EA%B0%9D%EC%B2%B4,-%EC%84%A4%EA%B3%84)
 [이남대](https://github.com/Weekend-development/object-study/wiki/%EC%9D%B4%EB%82%A8%EB%8C%80-%EA%B0%9D%EC%B2%B4,-%EC%84%A4%EA%B3%84)
 [이중권](https://github.com/Weekend-development/object-study/wiki/이중권-객체,-설계)
-[김윤겸]()
+[김윤겸](https://github.com/Weekend-development/object-study/wiki/%EA%B9%80%EC%9C%A4%EA%B2%B8-%EA%B0%9D%EC%B2%B4,-%EC%84%A4%EA%B3%84)
 [장호준](https://github.com/Weekend-development/object-study/wiki/%EC%9E%A5%ED%98%B8%EC%A4%80-%EA%B0%9D%EC%B2%B4,-%EC%84%A4%EA%B3%84)
 
 ### Ch2. 객체지향 프로그래밍
