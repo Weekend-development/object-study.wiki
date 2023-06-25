@@ -6,7 +6,7 @@
 [장호준](https://github.com/Weekend-development/object-study/wiki/%EC%9E%A5%ED%98%B8%EC%A4%80-%EA%B0%9D%EC%B2%B4,-%EC%84%A4%EA%B3%84)
 
 ### Ch2. 객체지향 프로그래밍
-[이정수]()
+[이정수](https://github.com/Weekend-development/object-study/wiki/%EC%9D%B4%EC%A0%95%EC%88%98---%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
 [이남대]()
 [이중권]()
 [김윤겸]()
