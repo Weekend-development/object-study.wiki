@@ -9,7 +9,7 @@
 [이정수](https://github.com/Weekend-development/object-study/wiki/%EC%9D%B4%EC%A0%95%EC%88%98---%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
 [이남대]()
 [이중권]()
-[김윤겸]()
+[김윤겸](https://github.com/Weekend-development/object-study/wiki/%EA%B9%80%EC%9C%A4%EA%B2%B8-%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
 [장호준]()
 
 ### Ch3. 역할, 책임, 협력
